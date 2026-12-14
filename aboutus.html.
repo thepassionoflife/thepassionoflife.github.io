@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABOUT US - THE PASSION OF LIFE</title>
+<style>
+body{margin:0;font-family:Arial;background:#e5eadf;color:#263326}
+header{background:#183b24;color:white;text-align:center;padding:35px 5px}
+header h1{white-space:nowrap;font-size:clamp(18px,5vw,38px);margin:0}
+nav{background:#344d2d;text-align:center;padding:18px 5px}
+nav a{display:inline-block;color:white;text-decoration:none;margin:7px;font-weight:bold;font-size:13px}
+main{max-width:900px;margin:25px auto;padding:35px 20px;background:white;text-align:center;border-top:5px solid #526b38;border-radius:10px;line-height:1.8}
+h2{color:#31532e}
+footer{background:#183b24;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>THE PASSION OF LIFE</h1>
+<p>DJT KENNEL FCI 6038</p>
+</header>
+<nav>
+<a href="index.html">HOME</a>
+<a href="psi.html">OUR DOGS</a>
+<a href="odgoj.html">OUR BREEDING DOGS</a>
+<a href="stenci.html">PUPPIES</a>
+<a href="kontakt.html">CONTACT</a>
+</nav>
+<main>
+<h2>ABOUT US</h2>
+<p>Our journey with this wonderful breed began in 2006.</p>
+<p>From the very beginning, we have been dedicated to breeding high-quality dogs for hunting, working competitions and dog shows.</p>
+<p>The Terrier is a small dog with a big heart.</p>
+<h2>HUNTING – WORK – CONFORMATION</h2>
+</main>
+<footer>THE PASSION OF LIFE DJT KENNEL</footer>
+</body>
+</html>
