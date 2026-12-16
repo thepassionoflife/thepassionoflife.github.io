@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,25 +16,26 @@ body {
     background: #142f20;
     color: white;
     font-family: Arial, sans-serif;
-    text-align: center;
     margin: 0;
-    padding: 20px 12px;
+    padding: 10px 8px 25px;
 }
 
 h1 {
-    color: #d5e9c5;
+    text-align: center;
     font-size: 23px;
-    margin: 15px 0 25px;
-    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin: 15px 0 18px;
+    color: #d5e9c5;
 }
 
 .dog {
     max-width: 650px;
-    margin: 0 auto;
-    padding: 15px;
+    margin: auto;
+    padding: 12px;
     background: #21452e;
     border: 1px solid #46694d;
     border-radius: 13px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
 .dog img {
@@ -43,20 +43,41 @@ h1 {
     width: 100%;
     max-width: 350px;
     height: auto;
-    margin: 0 auto;
+    margin: 0 auto 14px;
     border-radius: 9px;
+    border: 1px solid #56775a;
 }
 
-.dog-name {
-    color: #c5e6a5;
+.info {
+    text-align: left;
+}
+
+.info p {
     font-size: 15px;
     font-weight: bold;
-    margin-top: 15px;
+    line-height: 1.3;
+    margin: 0;
+    padding: 6px 0;
+    border: none;
+}
+
+.label {
+    color: white;
+    font-weight: bold;
+}
+
+.value {
+    color: #c5e6a5;
+    font-weight: bold;
 }
 
 @media (max-width: 380px) {
-    .dog-name {
+    .info p {
         font-size: 13px;
+    }
+
+    .dog {
+        padding: 9px;
     }
 }
 </style>
@@ -68,12 +89,16 @@ h1 {
 
 <div class="dog">
 
-    <img src="FB_IMG_1797432517912.jpg" alt="THE PASSION OF LIFE">
+<img src="FB_IMG_1797432517912.jpg" alt="BREED BY US">
 
-    <div class="dog-name">
-        CHB FANTA THE PASSION OF LIFE
-    </div>
+<div class="info">
 
+<p>
+<span class="label">DOG'S NAME:</span>
+<span class="value">CHB FANTA THE PASSION OF LIFE</span>
+</p>
+
+</div>
 </div>
 
 </body>
