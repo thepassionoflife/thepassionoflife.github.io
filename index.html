@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="sr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,90 +16,92 @@ html, body {
   margin: 0;
   padding: 0;
   width: 100%;
-  min-height: 100%;
-  font-family: Arial, sans-serif;
-  background: #183b24;
+  height: 100%;
+  overflow: hidden;
+  background: #005000;
 }
 
-.hero {
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #183b24;
-}
-
-.hero img {
-  display: block;
-  width: 100%;
+.stage {
+  position: relative;
+  width: 100vw;
   height: 100vh;
-  object-fit: contain;
-  object-position: center;
+  height: 100svh;
+  overflow: hidden;
 }
 
-nav {
+.stage img {
   width: 100%;
-  background: #183b24;
-  text-align: center;
-  padding: 18px 5px;
-  border-top: 2px solid #D4AF37;
+  height: 100%;
+  display: block;
+  object-fit: fill;
 }
 
-nav a {
-  display: inline-block;
-  color: #D4AF37;
-  text-decoration: none;
-  margin: 8px 10px;
-  font-size: 15px;
-  font-weight: bold;
+/* Nevidljivi linkovi preko menija na slici */
+.stage a {
+  position: absolute;
+  display: block;
+  background: transparent;
+  z-index: 5;
 }
 
-nav a:hover {
-  color: #F5D77A;
+/* Gornji red */
+.about {
+  left: 2%;
+  top: 4.5%;
+  width: 29%;
+  height: 4.5%;
 }
 
-footer {
-  background: #183b24;
-  color: #D4AF37;
-  text-align: center;
-  padding: 20px;
-  font-size: 14px;
+.dogs {
+  left: 34%;
+  top: 4.5%;
+  width: 30%;
+  height: 4.5%;
 }
 
-@media (max-width: 600px) {
-  .hero img {
-    height: 100svh;
-    object-fit: contain;
-  }
+.breed {
+  left: 66%;
+  top: 4.5%;
+  width: 33%;
+  height: 4.5%;
+}
 
-  nav a {
-    font-size: 13px;
-    margin: 8px 6px;
-  }
+/* Donji red */
+.puppies {
+  left: 17%;
+  top: 9.2%;
+  width: 31%;
+  height: 4.5%;
+}
+
+.contact {
+  left: 52%;
+  top: 9.2%;
+  width: 31%;
+  height: 4.5%;
 }
 </style>
 </head>
 
 <body>
 
-<section class="hero">
-  <img
-    src="https://raw.githubusercontent.com/thepassionoflife/tpol/main/file_00000000d6a88246b1ea8fa897605ab1.png"
-    alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
-</section>
+<div class="stage">
 
-<nav>
-  <a href="aboutus.html">ABOUT US</a>
-  <a href="ourdogs.html">OUR DOGS</a>
-  <a href="breedbyus.html">BREED BY US</a>
-  <a href="puppies.html">PUPPIES</a>
-  <a href="contact.html">CONTACT</a>
-</nav>
+<img
+src="https://raw.githubusercontent.com/thepassionoflife/tpol/main/file_00000000d6a88246b1ea8fa897605ab1.png"
+alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
 
-<footer>
-THE PASSION OF LIFE KENNEL
-</footer>
+<a class="about" href="aboutus.html" aria-label="About Us"></a>
+
+<a class="dogs" href="ourdogs.html" aria-label="Our Dogs"></a>
+
+<a class="breed" href="breedbyus.html" aria-label="Breed By Us"></a>
+
+<a class="puppies" href="puppies.html" aria-label="Puppies"></a>
+
+<a class="contact" href="contact.html" aria-label="Contact"></a>
+
+</div>
 
 </body>
 </html>
