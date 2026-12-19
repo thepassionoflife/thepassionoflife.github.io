@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,45 +11,46 @@
   box-sizing: border-box;
 }
 
-body {
+html, body {
   margin: 0;
+  width: 100%;
+  min-height: 100%;
   font-family: Arial, sans-serif;
-  background: #e5eadf;
-  color: #D4AF37;
-}
-
-header {
   background: #183b24;
-  color: #D4AF37;
-  text-align: center;
-  padding: 45px 5px;
-  border-bottom: 5px solid #89965b;
 }
 
-header h1 {
-  white-space: nowrap;
-  font-size: clamp(22px, 7vw, 50px);
-  letter-spacing: 2px;
-  margin: 0;
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #183b24;
 }
 
-header p {
-  font-size: 16px;
-  letter-spacing: 2px;
+.hero img {
+  display: block;
+  width: 100%;
+  height: 100vh;
+  object-fit: contain;
+  object-position: center;
 }
 
 nav {
-  background: #344d2d;
+  width: 100%;
+  background: #183b24;
   text-align: center;
   padding: 18px 5px;
+  border-top: 2px solid #D4AF37;
 }
 
 nav a {
   display: inline-block;
   color: #D4AF37;
   text-decoration: none;
-  margin: 7px 9px;
-  font-size: 13px;
+  margin: 8px 10px;
+  font-size: 15px;
   font-weight: bold;
 }
 
@@ -58,71 +58,41 @@ nav a:hover {
   color: #F5D77A;
 }
 
-main {
-  max-width: 1000px;
-  min-height: 350px;
-  margin: 25px auto;
-  padding: 50px 15px;
-  background: #dcebd5;
-  border-radius: 10px;
-  text-align: center;
-  border-top: 5px solid #526b38;
-}
-
-main h2 {
-  color: #D4AF37;
-  letter-spacing: 2px;
-}
-
-main p {
-  line-height: 1.8;
-  color: #D4AF37;
-}
-
-.logo {
-  display: block;
-  width: 90%;
-  max-width: 650px;
-  height: auto;
-  margin: 30px auto 10px;
-  border-radius: 10px;
-}
-
 footer {
   background: #183b24;
   color: #D4AF37;
   text-align: center;
-  padding: 25px;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .hero img {
+    height: 100svh;
+    object-fit: contain;
+  }
+
+  nav a {
+    font-size: 13px;
+    margin: 8px 6px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<header>
-<h1>THE PASSION OF LIFE</h1>
-<p>DJT KENNEL FCI 6038</p>
-</header>
+<section class="hero">
+  <img src="IMG_20260531_132304.png"
+       alt="THE PASSION OF LIFE DJT KENNEL FCI 6038">
+</section>
 
 <nav>
-<a href="aboutus.html">ABOUT US</a>
-<a href="ourdogs.html">OUR DOGS</a>
-<a href="breedbyus.html">BREED BY US</a>
-<a href="puppies.html">PUPPIES</a>
-<a href="contact.html">CONTACT</a>
+  <a href="aboutus.html">ABOUT US</a>
+  <a href="ourdogs.html">OUR DOGS</a>
+  <a href="breedbyus.html">BREED BY US</a>
+  <a href="puppies.html">PUPPIES</a>
+  <a href="contact.html">CONTACT</a>
 </nav>
-
-<main>
-
-<h2>WELCOME TO OUR KENNEL</h2>
-
-<p>DEDICATED TO QUALITY AND PASSION FOR DJT</p>
-
-<img src="IMG_20260531_132304.png"
-     alt="THE PASSION OF LIFE DJT KENNEL"
-     class="logo">
-
-</main>
 
 <footer>
 THE PASSION OF LIFE KENNEL
